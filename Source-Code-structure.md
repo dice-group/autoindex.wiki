@@ -1,6 +1,7 @@
 ### Dependency Injection of Input and Output JSON.
 
 Incoming JSON    : autoindex/request 
+
 Standard Response: autoindex/response
 
 Any POST Request will be converted to class Object of type defined under autoindex/request by Spring's dependency injection. Similarly values set under autoindex/response will be converted to JSON which will be returned to the caller.
